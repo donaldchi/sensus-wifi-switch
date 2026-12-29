@@ -6,17 +6,27 @@
     {
       "id": "0x000000E7",
       "name": "Wi-Fi Switch Probe",
-      "version": "0.1.5-probe",
-      "versionCode": 6,
-      "summary": "Read-only Wi-Fi diagnostics with on-screen summary and photo QR export. Switching is disabled.",
+      "version": "0.1.6-probe",
+      "versionCode": 7,
+      "summary": "Read-only Wi-Fi diagnostics; results via RemoteLogger (photo QR fallback). Switching is disabled.",
       "author": "donaldchi",
-      "url": "packages/0x000000E7-0.1.5-probe.zip",
-      "size": 54198,
-      "sha256": "f435b3b0f076da1ef01dff9c8fc3f11e50a3adcd321dd75fea197ce58bbe62d9",
+      "url": "packages/0x000000E7-0.1.6-probe.zip",
+      "size": 55322,
+      "sha256": "36c0e5417d187222383e862fb7610c3d296356f9e8284d7a47ed53242ef102d1",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.5-probe",
+          "versionCode": 6,
+          "url": "packages/0x000000E7-0.1.5-probe.zip",
+          "size": 54198,
+          "sha256": "f435b3b0f076da1ef01dff9c8fc3f11e50a3adcd321dd75fea197ce58bbe62d9",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.4-probe",
           "versionCode": 5,
